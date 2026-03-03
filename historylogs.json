@@ -1,0 +1,162 @@
+[
+  {
+    "log_id": "LOG001",
+    "machine_id": "CNC-01",
+    "problem_occurred": "Spindle overheating detected with sustained temperature above 92C and abnormal vibration levels of 5.8 mm/s. Operators reported burning smell and reduced cutting precision during high RPM operations.",
+    "action": "Machine was shut down immediately. Thermal inspection confirmed inadequate lubrication in spindle bearings. Bearings were replaced and lubrication channels were flushed. Cooling fan airflow was improved and vibration calibration was performed. Preventive maintenance schedule updated to monitor lubrication weekly.",
+    "parts_used": ["spindle bearing set", "high temperature grease", "cooling fan filter"],
+    "downtime_hours": 6.5
+  },
+  {
+    "log_id": "LOG002",
+    "machine_id": "HYD-Press-02",
+    "problem_occurred": "Hydraulic pressure fluctuations between 1800-2500 PSI causing inconsistent pressing force. Temperature stable at 65C but vibration spikes observed during load cycles.",
+    "action": "Hydraulic lines inspected for leaks. Pressure relief valve found partially blocked with debris. Valve cleaned and hydraulic fluid replaced. System recalibrated and pressure sensors re-aligned. Added filtration upgrade to prevent recurrence.",
+    "parts_used": ["hydraulic fluid", "pressure relief valve kit", "oil filter cartridge"],
+    "downtime_hours": 4.0
+  },
+  {
+    "log_id": "LOG003",
+    "machine_id": "CONV-07",
+    "problem_occurred": "Conveyor motor drawing 30 percent higher current than baseline and emitting intermittent grinding noise. Vibration level measured at 6.2 mm/s indicating mechanical imbalance.",
+    "action": "Motor housing opened and worn-out bearings identified. Shaft alignment corrected and motor bearings replaced. Conveyor belt tension adjusted. Electrical load test performed post repair.",
+    "parts_used": ["motor bearing", "alignment shims"],
+    "downtime_hours": 3.5
+  },
+  {
+    "log_id": "LOG004",
+    "machine_id": "COMP-03",
+    "problem_occurred": "Air compressor temperature rising to 110C with oil pressure drop warning. High vibration detected during compression cycle.",
+    "action": "Oil separator clogged leading to insufficient lubrication. Separator replaced and oil topped up. Cooling fins cleaned to improve airflow. Implemented predictive oil monitoring via sensor alerts.",
+    "parts_used": ["oil separator", "compressor oil"],
+    "downtime_hours": 5.0
+  },
+  {
+    "log_id": "LOG005",
+    "machine_id": "FURN-01",
+    "problem_occurred": "Industrial furnace temperature inconsistency with deviation of plus minus 25C from setpoint. Sensor readings unstable and heating cycles irregular.",
+    "action": "Thermocouple found degraded due to prolonged exposure. Replaced temperature sensor and recalibrated control system. Heating coils inspected and cleaned. Control firmware updated.",
+    "parts_used": ["thermocouple sensor"],
+    "downtime_hours": 2.5
+  },
+  {
+    "log_id": "LOG006",
+    "machine_id": "ROBO-Arm-04",
+    "problem_occurred": "Robotic arm joint 3 showing vibration spikes of 7.1 mm/s and positioning inaccuracies beyond tolerance. Motor temperature slightly elevated at 78C.",
+    "action": "Joint actuator disassembled and gear wear identified. Gear assembly replaced and servo motor recalibrated. Applied fresh lubrication and ran diagnostic motion tests.",
+    "parts_used": ["gear assembly", "servo lubricant"],
+    "downtime_hours": 7.0
+  },
+  {
+    "log_id": "LOG007",
+    "machine_id": "PUMP-09",
+    "problem_occurred": "Centrifugal pump showing cavitation noise and pressure drop of 20 percent. Vibration levels increasing gradually over 48 hours.",
+    "action": "Inlet pipe blockage discovered causing air entrainment. Pipe cleaned and impeller inspected for erosion. Damaged impeller replaced and system rebalanced.",
+    "parts_used": ["pump impeller", "seal kit"],
+    "downtime_hours": 4.5
+  },
+  {
+    "log_id": "LOG008",
+    "machine_id": "GEN-02",
+    "problem_occurred": "Generator output voltage unstable with overheating at 95C. Excessive carbon buildup observed in brushes.",
+    "action": "Carbon brushes replaced and commutator cleaned. Cooling vents cleared. Electrical insulation resistance tested and confirmed within range.",
+    "parts_used": ["carbon brushes"],
+    "downtime_hours": 3.0
+  },
+  {
+    "log_id": "LOG009",
+    "machine_id": "CNC-02",
+    "problem_occurred": "Tool wear causing surface finish degradation and slight spindle vibration increase to 4.9 mm/s.",
+    "action": "Cutting tool replaced and spindle alignment verified. Implemented automated tool wear tracking using sensor feedback.",
+    "parts_used": ["cutting tool insert"],
+    "downtime_hours": 1.5
+  },
+  {
+    "log_id": "LOG010",
+    "machine_id": "BOIL-05",
+    "problem_occurred": "Boiler pressure exceeded safe threshold reaching 320 PSI. Temperature rising steadily with delayed relief valve response.",
+    "action": "Safety valve inspected and replaced. Pressure control system recalibrated. Conducted safety audit and reinforced monitoring alerts.",
+    "parts_used": ["safety valve"],
+    "downtime_hours": 6.0
+  },
+  {
+    "log_id": "LOG011",
+    "machine_id": "LATHE-03",
+    "problem_occurred": "Lathe spindle producing uneven cuts with vibration oscillations. Temperature stable but acoustic noise increased.",
+    "action": "Spindle chuck loosened due to improper torque. Re-tightened assembly and replaced worn bushings. Performed test cuts for validation.",
+    "parts_used": ["spindle bushings"],
+    "downtime_hours": 2.0
+  },
+  {
+    "log_id": "LOG012",
+    "machine_id": "MILL-06",
+    "problem_occurred": "Milling machine motor overheating during heavy load cycles with current spike beyond rated capacity.",
+    "action": "Cooling duct blocked with dust accumulation. Cleaned ducts and installed improved ventilation grill. Motor windings tested and confirmed intact.",
+    "parts_used": ["ventilation grill"],
+    "downtime_hours": 2.8
+  },
+  {
+    "log_id": "LOG013",
+    "machine_id": "PACK-08",
+    "problem_occurred": "Packaging line slowdown due to belt misalignment and tension inconsistency. Vibration mild but repetitive jamming occurred.",
+    "action": "Realigned conveyor system and replaced worn tension rollers. Conducted throughput optimization test.",
+    "parts_used": ["tension roller"],
+    "downtime_hours": 3.2
+  },
+  {
+    "log_id": "LOG014",
+    "machine_id": "DRILL-11",
+    "problem_occurred": "Drill press motor emitting high pitch noise and drawing irregular power. Vibration trending upward over last week.",
+    "action": "Motor capacitor failing leading to unstable startup torque. Capacitor replaced and power supply checked for voltage stability.",
+    "parts_used": ["motor capacitor"],
+    "downtime_hours": 1.8
+  },
+  {
+    "log_id": "LOG015",
+    "machine_id": "COOL-04",
+    "problem_occurred": "Cooling system inefficiency with outlet temperature 15C higher than expected. Compressor cycling excessively.",
+    "action": "Refrigerant level low due to minor leakage. Leak sealed and refrigerant recharged. System performance tested under load.",
+    "parts_used": ["refrigerant gas"],
+    "downtime_hours": 4.0
+  },
+  {
+    "log_id": "LOG016",
+    "machine_id": "CUT-09",
+    "problem_occurred": "Laser cutter experiencing inconsistent beam intensity and overheating alarms.",
+    "action": "Laser lens contaminated reducing beam focus. Lens cleaned and cooling pump inspected. Firmware updated to optimize duty cycle.",
+    "parts_used": ["laser lens"],
+    "downtime_hours": 3.6
+  },
+  {
+    "log_id": "LOG017",
+    "machine_id": "MIX-02",
+    "problem_occurred": "Industrial mixer showing abnormal torque resistance and vibration during high speed mixing.",
+    "action": "Agitator shaft slightly bent causing imbalance. Shaft replaced and bearings lubricated. Load test performed post repair.",
+    "parts_used": ["agitator shaft", "bearing grease"],
+    "downtime_hours": 5.5
+  },
+  {
+    "log_id": "LOG018",
+    "machine_id": "PANEL-01",
+    "problem_occurred": "Control panel overheating and random shutdown events. Internal temperature reached 85C.",
+    "action": "Cooling fan failure identified. Fan replaced and wiring connections tightened. Installed temperature monitoring alert.",
+    "parts_used": ["cooling fan"],
+    "downtime_hours": 2.3
+  },
+  {
+    "log_id": "LOG019",
+    "machine_id": "WELD-05",
+    "problem_occurred": "Welding unit inconsistent arc stability and excessive spatter formation.",
+    "action": "Electrode tip worn out and gas flow irregular. Replaced electrode and adjusted gas regulator. Performed calibration weld test.",
+    "parts_used": ["electrode tip"],
+    "downtime_hours": 1.7
+  },
+  {
+    "log_id": "LOG020",
+    "machine_id": "PUMP-12",
+    "problem_occurred": "Submersible pump motor tripping due to overload protection trigger. Current 40 percent above normal baseline.",
+    "action": "Impeller jammed with debris leading to excessive torque. Cleared debris and replaced overload relay. Implemented debris filter at intake.",
+    "parts_used": ["overload relay"],
+    "downtime_hours": 4.8
+  }
+]
